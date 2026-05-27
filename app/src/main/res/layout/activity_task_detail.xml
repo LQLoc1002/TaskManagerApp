@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF5F5F5">
+
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500" app:titleTextColor="@color/white"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Info Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+                app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+
+                    <TextView android:id="@+id/tvTitle" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textSize="20sp"
+                        android:textStyle="bold" android:textColor="#212121"
+                        android:layout_marginBottom="12dp"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Ưu tiên: " android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvPriority" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Trạng thái: " android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Danh mục: " android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvCategory" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Tạo lúc: " android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvCreatedAt" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <!-- FIX 2: Deadline section with edit button -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="⏰ Deadline" android:textStyle="bold"
+                        android:layout_marginBottom="4dp"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:id="@+id/tvDeadline" android:layout_width="0dp"
+                            android:layout_height="wrap_content" android:layout_weight="1"
+                            android:textColor="#E53935"/>
+                        <Button android:id="@+id/btnPickDeadline"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="✏️ Sửa" android:textSize="12sp"
+                            android:paddingStart="12dp" android:paddingEnd="12dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Description Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+                app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📝 Mô tả" android:textStyle="bold" android:textSize="16sp"
+                        android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvDescription" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textColor="#555555"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Progress Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+                app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="📊 Tiến độ"
+                            android:textStyle="bold" android:textSize="16sp"/>
+                        <TextView android:id="@+id/tvProgressPercent"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="0%" android:textStyle="bold"
+                            android:textColor="@color/purple_500" android:textSize="16sp"/>
+                    </LinearLayout>
+                    <ProgressBar android:id="@+id/progressBar"
+                        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:max="100" android:progressTint="@color/purple_500"
+                        android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvProgressNote" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textColor="#666666"
+                        android:textSize="13sp"/>
+                    <Button android:id="@+id/btnUpdateProgress"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Cập nhật tiến độ" android:layout_marginTop="8dp"
+                        android:visibility="gone"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button android:id="@+id/btnEditTask"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="✏️ Chỉnh sửa công việc" android:padding="14dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

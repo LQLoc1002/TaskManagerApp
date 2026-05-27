@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tasks"
+        android:title="Công việc"
+        android:icon="@drawable/ic_task" />
+    <item
+        android:id="@+id/nav_projects"
+        android:title="Dự án"
+        android:icon="@drawable/ic_project" />
+    <item
+        android:id="@+id/nav_schedule"
+        android:title="Lịch trình"
+        android:icon="@drawable/ic_schedule" />
+    <item
+        android:id="@+id/nav_notif"
+        android:title="Thông báo"
+        android:icon="@drawable/ic_notification" />
+    <item
+        android:id="@+id/nav_resource"
+        android:title="Nguồn lực"
+        android:icon="@drawable/ic_resource" />
+</menu>

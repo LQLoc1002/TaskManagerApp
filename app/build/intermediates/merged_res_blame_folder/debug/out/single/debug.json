@@ -1,0 +1,170 @@
+[
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_spinner_bg.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/spinner_bg.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_notification.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_resource.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_resource.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/menu_menu_task_detail.xml.flat",
+        "source": "com.taskmanager.app-main-49:/menu/menu_task_detail.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_fragment_resource.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/fragment_resource.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.taskmanager.app-main-49:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/menu_menu_main.xml.flat",
+        "source": "com.taskmanager.app-main-49:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_register.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_task.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_schedule.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_schedule.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_splash.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_spinner_white_bg.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/spinner_white_bg.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_fragment_project.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/fragment_project.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_dialog_add_schedule.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/dialog_add_schedule.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_task_detail.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_member.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_member.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_project.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_project.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_project.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_project.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_dialog_add_resource.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/dialog_add_resource.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_project_detail.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_project_detail.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_fragment_task.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/fragment_task.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_task.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_task.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_resource.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_resource.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_login.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_profile.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_schedule.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_schedule.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_notification.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_add_white.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_add_white.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_chat_sent.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_chat_sent.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_add_edit_task.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_add_edit_task.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_group_chat.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_group_chat.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_fragment_schedule.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/fragment_schedule.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_item_chat_received.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/item_chat_received.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_add_edit_project.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_add_edit_project.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.taskmanager.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_fragment_notification.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/fragment_notification.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.taskmanager.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/drawable_ic_person.xml.flat",
+        "source": "com.taskmanager.app-main-49:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-merged_res-47:/layout_activity_member_list.xml.flat",
+        "source": "com.taskmanager.app-main-49:/layout/activity_member_list.xml"
+    }
+]

@@ -1,0 +1,288 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.taskmanager"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:4:5-77
+12-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:4:22-74
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:5:5-81
+13-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:5:22-78
+14    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+14-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:6:5-79
+14-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:6:22-76
+15    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+15-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:7:5-76
+15-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:7:22-73
+16    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+16-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:8:5-75
+16-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:8:22-72
+17    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+17-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:9:5-75
+17-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:9:22-72
+18    <uses-permission
+18-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:10:5-106
+19        android:name="android.permission.READ_EXTERNAL_STORAGE"
+19-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:10:22-77
+20        android:maxSdkVersion="32" />
+20-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:10:78-104
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+23        android:name="com.taskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.taskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:11:5-56:19
+29        android:allowBackup="true"
+29-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:12:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.9.0] /Users/lequangloc1002/.gradle/caches/transforms-3/f0f4ee7c3b88100b2d2cd4b05ab423cd/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:icon="@mipmap/ic_launcher"
+33-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:13:9-43
+34        android:label="@string/app_name"
+34-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:14:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:15:9-54
+36        android:supportsRtl="true"
+36-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:16:9-35
+37        android:testOnly="true"
+38        android:theme="@style/Theme.TaskManager" >
+38-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:17:9-49
+39        <activity
+39-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:18:9-24:20
+40            android:name="com.taskmanager.ui.auth.SplashActivity"
+40-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:18:19-57
+41            android:exported="true"
+41-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:18:58-81
+42            android:theme="@style/Theme.TaskManager.Splash" >
+42-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:19:13-60
+43            <intent-filter>
+43-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:20:13-23:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:21:17-68
+44-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:21:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:22:17-76
+46-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:22:27-74
+47            </intent-filter>
+48        </activity>
+49        <activity
+49-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:25:9-83
+50            android:name="com.taskmanager.ui.auth.LoginActivity"
+50-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:25:19-56
+51            android:exported="false" />
+51-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:25:57-81
+52        <activity
+52-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:26:9-86
+53            android:name="com.taskmanager.ui.auth.RegisterActivity"
+53-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:26:19-59
+54            android:exported="false" />
+54-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:26:60-84
+55        <activity
+55-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:27:9-29:57
+56            android:name="com.taskmanager.MainActivity"
+56-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:27:19-47
+57            android:exported="false"
+57-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:27:48-72
+58            android:theme="@style/Theme.TaskManager.NoActionBar"
+58-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:28:13-65
+59            android:windowSoftInputMode="adjustResize" />
+59-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:29:13-55
+60        <activity
+60-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:30:9-32:57
+61            android:name="com.taskmanager.ui.task.TaskDetailActivity"
+61-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:30:19-61
+62            android:exported="false"
+62-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:30:62-86
+63            android:parentActivityName="com.taskmanager.MainActivity"
+63-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:32:13-55
+64            android:theme="@style/Theme.TaskManager.NoActionBar" />
+64-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:31:13-65
+65        <activity
+65-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:33:9-35:57
+66            android:name="com.taskmanager.ui.task.AddEditTaskActivity"
+66-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:33:19-62
+67            android:exported="false"
+67-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:33:63-87
+68            android:theme="@style/Theme.TaskManager.NoActionBar"
+68-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:34:13-65
+69            android:windowSoftInputMode="adjustResize" />
+69-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:35:13-55
+70        <activity
+70-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:36:9-38:57
+71            android:name="com.taskmanager.ui.project.ProjectDetailActivity"
+71-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:36:19-67
+72            android:exported="false"
+72-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:36:68-92
+73            android:parentActivityName="com.taskmanager.MainActivity"
+73-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:38:13-55
+74            android:theme="@style/Theme.TaskManager.NoActionBar" />
+74-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:37:13-65
+75        <activity
+75-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:39:9-41:57
+76            android:name="com.taskmanager.ui.project.AddEditProjectActivity"
+76-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:39:19-68
+77            android:exported="false"
+77-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:39:69-93
+78            android:theme="@style/Theme.TaskManager.NoActionBar"
+78-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:40:13-65
+79            android:windowSoftInputMode="adjustResize" />
+79-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:41:13-55
+80        <activity
+80-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:42:9-44:57
+81            android:name="com.taskmanager.ui.chat.GroupChatActivity"
+81-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:42:19-60
+82            android:exported="false"
+82-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:42:61-85
+83            android:theme="@style/Theme.TaskManager.NoActionBar"
+83-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:43:13-65
+84            android:windowSoftInputMode="adjustResize" />
+84-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:44:13-55
+85        <activity
+85-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:45:9-46:67
+86            android:name="com.taskmanager.ui.project.MemberListActivity"
+86-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:45:19-64
+87            android:exported="false"
+87-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:45:65-89
+88            android:theme="@style/Theme.TaskManager.NoActionBar" />
+88-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:46:13-65
+89        <activity
+89-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:47:9-49:57
+90            android:name="com.taskmanager.ui.profile.ProfileActivity"
+90-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:47:19-61
+91            android:exported="false"
+91-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:47:62-86
+92            android:theme="@style/Theme.TaskManager.NoActionBar"
+92-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:48:13-65
+93            android:windowSoftInputMode="adjustResize" />
+93-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:49:13-55
+94
+95        <receiver
+95-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:50:9-88
+96            android:name="com.taskmanager.utils.NotificationReceiver"
+96-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:50:19-61
+97            android:exported="false" />
+97-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:50:62-86
+98        <receiver
+98-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:51:9-55:20
+99            android:name="com.taskmanager.utils.BootReceiver"
+99-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:51:19-53
+100            android:exported="true" >
+100-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:51:54-77
+101            <intent-filter>
+101-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:52:13-54:29
+102                <action android:name="android.intent.action.BOOT_COMPLETED" />
+102-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:53:17-78
+102-->/Users/lequangloc1002/Downloads/TaskManagerApp_commented/app/src/main/AndroidManifest.xml:53:25-76
+103            </intent-filter>
+104        </receiver>
+105
+106        <provider
+106-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+107            android:name="androidx.startup.InitializationProvider"
+107-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+108            android:authorities="com.taskmanager.androidx-startup"
+108-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+109            android:exported="false" >
+109-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+110            <meta-data
+110-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+111-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+112                android:value="androidx.startup" />
+112-->[androidx.emoji2:emoji2:1.2.0] /Users/lequangloc1002/.gradle/caches/transforms-3/4ef2d37eca9ad04b2c397a091ea18fe4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+113            <meta-data
+113-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/lequangloc1002/.gradle/caches/transforms-3/3f60248b365a06630481943e8df51b3b/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+114                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+114-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/lequangloc1002/.gradle/caches/transforms-3/3f60248b365a06630481943e8df51b3b/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+115                android:value="androidx.startup" />
+115-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/lequangloc1002/.gradle/caches/transforms-3/3f60248b365a06630481943e8df51b3b/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+116            <meta-data
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+117                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+118                android:value="androidx.startup" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+119        </provider>
+120
+121        <uses-library
+121-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:25:9-27:40
+122            android:name="androidx.window.extensions"
+122-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:26:13-54
+123            android:required="false" />
+123-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:27:13-37
+124        <uses-library
+124-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:28:9-30:40
+125            android:name="androidx.window.sidecar"
+125-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:29:13-51
+126            android:required="false" />
+126-->[androidx.window:window:1.0.0] /Users/lequangloc1002/.gradle/caches/transforms-3/1ae6e77809f4888c8751f84f07517c6d/transformed/jetified-window-1.0.0/AndroidManifest.xml:30:13-37
+127
+128        <service
+128-->[androidx.room:room-runtime:2.6.1] /Users/lequangloc1002/.gradle/caches/transforms-3/2c5ddfa82d9e551fe5b89586e1bcabc6/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+129            android:name="androidx.room.MultiInstanceInvalidationService"
+129-->[androidx.room:room-runtime:2.6.1] /Users/lequangloc1002/.gradle/caches/transforms-3/2c5ddfa82d9e551fe5b89586e1bcabc6/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+130            android:directBootAware="true"
+130-->[androidx.room:room-runtime:2.6.1] /Users/lequangloc1002/.gradle/caches/transforms-3/2c5ddfa82d9e551fe5b89586e1bcabc6/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+131            android:exported="false" />
+131-->[androidx.room:room-runtime:2.6.1] /Users/lequangloc1002/.gradle/caches/transforms-3/2c5ddfa82d9e551fe5b89586e1bcabc6/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+132
+133        <receiver
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+134            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+135            android:directBootAware="false"
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+136            android:enabled="true"
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+137            android:exported="true"
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+138            android:permission="android.permission.DUMP" >
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+139            <intent-filter>
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+140                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+141            </intent-filter>
+142            <intent-filter>
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+143                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+144            </intent-filter>
+145            <intent-filter>
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+146                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+147            </intent-filter>
+148            <intent-filter>
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+149                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/lequangloc1002/.gradle/caches/transforms-3/d7e75382fd4fb70314ddb3a6f5c689ec/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+150            </intent-filter>
+151        </receiver>
+152    </application>
+153
+154</manifest>

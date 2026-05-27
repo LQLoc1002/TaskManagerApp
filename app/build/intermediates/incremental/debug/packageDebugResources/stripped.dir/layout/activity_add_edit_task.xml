@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF5F5F5">
+
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500" app:titleTextColor="@color/white"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Thông tin cơ bản -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+                app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Tiêu đề công việc *" android:layout_marginBottom="12dp">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etTitle" android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Mô tả" android:layout_marginBottom="12dp">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etDescription" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:minLines="3"
+                            android:gravity="top|start"
+                            android:inputType="textMultiLine"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="Danh mục" android:layout_marginBottom="12dp">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etCategory" android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Mức độ ưu tiên" android:textStyle="bold"
+                        android:layout_marginBottom="4dp"/>
+                    <Spinner android:id="@+id/spinnerPriority" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginBottom="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Kế hoạch lặp -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+                app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📋 Kế hoạch" android:textStyle="bold"
+                        android:textSize="15sp" android:layout_marginBottom="8dp"/>
+
+                    <!-- RadioGroup: lựa chọn chính -->
+                    <RadioGroup android:id="@+id/rgScheduleMode"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:layout_marginBottom="8dp">
+                        <RadioButton android:id="@+id/rbDeadline"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📅 Đặt deadline (chỉ hiện 1 lần trên lịch)"
+                            android:checked="true"/>
+                        <RadioButton android:id="@+id/rbRepeat"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🔁 Lặp lại"/>
+                    </RadioGroup>
+
+                    <!-- Panel Deadline -->
+                    <LinearLayout android:id="@+id/panelDeadline"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:id="@+id/tvDeadline" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:text="Chưa đặt deadline"
+                            android:textColor="#666666" android:layout_marginBottom="8dp"/>
+                        <Button android:id="@+id/btnPickDeadline" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="Chọn deadline"
+                            android:layout_marginBottom="8dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🔔 Nhắc nhở trước deadline" android:textStyle="bold"
+                            android:textSize="13sp" android:layout_marginBottom="4dp"/>
+                        <Spinner android:id="@+id/spinnerReminder" android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <!-- Panel Lặp -->
+                    <LinearLayout android:id="@+id/panelRepeat"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:visibility="gone">
+
+                        <!-- Các ngày trong tuần -->
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📆 Lặp theo thứ trong tuần (chọn nhiều):"
+                            android:textSize="13sp" android:textColor="#333" android:textStyle="bold"
+                            android:layout_marginBottom="6dp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:layout_marginBottom="4dp">
+                            <CheckBox android:id="@+id/cbMon" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T2" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbTue" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T3" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbWed" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T4" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbThu" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T5" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbFri" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T6" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbSat" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="T7" android:textSize="12sp"/>
+                            <CheckBox android:id="@+id/cbSun" android:layout_width="0dp"
+                                android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="CN" android:textSize="12sp"/>
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp"
+                            android:background="#E0E0E0" android:layout_marginVertical="8dp"/>
+
+                        <!-- Lặp theo tháng -->
+                        <CheckBox android:id="@+id/cbMonthly"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📅 Lặp theo tháng"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="4dp"/>
+
+                        <!-- Panel lặp tháng -->
+                        <LinearLayout android:id="@+id/panelMonthly"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="vertical" android:visibility="gone"
+                            android:paddingStart="8dp" android:layout_marginBottom="8dp">
+
+                            <!-- Ngày bắt đầu lặp tháng -->
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="horizontal" android:gravity="center_vertical"
+                                android:layout_marginBottom="6dp">
+                                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:id="@+id/tvMonthlyStartDate"
+                                    android:text="Ngày bắt đầu: Chưa chọn" android:textColor="#555"/>
+                                <Button android:id="@+id/btnPickMonthlyStart"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="Chọn" android:textSize="12sp"/>
+                            </LinearLayout>
+
+                            <!-- Ngày kết thúc lặp tháng -->
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Ngày kết thúc lặp:" android:textSize="12sp"
+                                android:textColor="#555" android:layout_marginBottom="4dp"/>
+                            <RadioGroup android:id="@+id/rgMonthlyEnd"
+                                android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <RadioButton android:id="@+id/rbMonthlyNoEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="♾️ Không kết thúc" android:checked="true"/>
+                                <RadioButton android:id="@+id/rbMonthlyHasEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="📅 Kết thúc vào ngày"/>
+                            </RadioGroup>
+                            <LinearLayout android:id="@+id/layoutMonthlyEndDate"
+                                android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="horizontal" android:gravity="center_vertical"
+                                android:visibility="gone">
+                                <TextView android:id="@+id/tvMonthlyEndDate"
+                                    android:layout_width="0dp" android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Chưa chọn ngày kết thúc" android:textColor="#666"/>
+                                <Button android:id="@+id/btnPickMonthlyEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="Chọn" android:textSize="12sp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp"
+                            android:background="#E0E0E0" android:layout_marginVertical="8dp"/>
+
+                        <!-- Lặp theo năm -->
+                        <CheckBox android:id="@+id/cbYearly"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🗓️ Lặp theo năm"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="4dp"/>
+
+                        <!-- Panel lặp năm -->
+                        <LinearLayout android:id="@+id/panelYearly"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="vertical" android:visibility="gone"
+                            android:paddingStart="8dp">
+
+                            <!-- Ngày bắt đầu lặp năm -->
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="horizontal" android:gravity="center_vertical"
+                                android:layout_marginBottom="6dp">
+                                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:id="@+id/tvYearlyStartDate"
+                                    android:text="Ngày trong năm: Chưa chọn" android:textColor="#555"/>
+                                <Button android:id="@+id/btnPickYearlyStart"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="Chọn" android:textSize="12sp"/>
+                            </LinearLayout>
+
+                            <!-- Ngày kết thúc lặp năm -->
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Ngày kết thúc lặp:" android:textSize="12sp"
+                                android:textColor="#555" android:layout_marginBottom="4dp"/>
+                            <RadioGroup android:id="@+id/rgYearlyEnd"
+                                android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <RadioButton android:id="@+id/rbYearlyNoEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="♾️ Không kết thúc" android:checked="true"/>
+                                <RadioButton android:id="@+id/rbYearlyHasEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="📅 Kết thúc vào năm"/>
+                            </RadioGroup>
+                            <LinearLayout android:id="@+id/layoutYearlyEndDate"
+                                android:layout_width="match_parent" android:layout_height="wrap_content"
+                                android:orientation="horizontal" android:gravity="center_vertical"
+                                android:visibility="gone">
+                                <TextView android:id="@+id/tvYearlyEndDate"
+                                    android:layout_width="0dp" android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Chưa chọn năm kết thúc" android:textColor="#666"/>
+                                <Button android:id="@+id/btnPickYearlyEnd"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                    android:text="Chọn" android:textSize="12sp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Phân công thành viên -->
+            <androidx.cardview.widget.CardView android:id="@+id/layoutAssignee"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp" app:cardElevation="3dp"
+                android:layout_marginBottom="12dp" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="👤 Phân công cho thành viên" android:textStyle="bold"
+                        android:textSize="15sp" android:layout_marginBottom="8dp"/>
+                    <Spinner android:id="@+id/spinnerAssignee" android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button android:id="@+id/btnSave" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="💾 Lưu công việc"
+                android:textSize="16sp" android:padding="14dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

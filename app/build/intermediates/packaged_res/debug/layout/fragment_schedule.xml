@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple_500"
+        android:padding="16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lịch và Deadline"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btnPrevMonth"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="&#60;"
+                android:textColor="@color/white"
+                android:background="#33FFFFFF"
+                android:padding="0dp"/>
+
+            <TextView
+                android:id="@+id/tvMonthYear"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"/>
+
+            <Button
+                android:id="@+id/btnNextMonth"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="&#62;"
+                android:textColor="@color/white"
+                android:background="#33FFFFFF"
+                android:padding="0dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Chú thích màu sắc -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="#FFFFFF"
+        android:gravity="center">
+
+        <View android:layout_width="12dp" android:layout_height="12dp"
+            android:background="@color/priority_critical" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Khẩn" android:textSize="11sp" android:layout_marginEnd="10dp"
+            android:textColor="@color/priority_critical"/>
+
+        <View android:layout_width="12dp" android:layout_height="12dp"
+            android:background="@color/priority_high" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Cao" android:textSize="11sp" android:layout_marginEnd="10dp"
+            android:textColor="@color/priority_high"/>
+
+        <View android:layout_width="12dp" android:layout_height="12dp"
+            android:background="@color/priority_medium" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Trung bình" android:textSize="11sp" android:layout_marginEnd="10dp"
+            android:textColor="@color/priority_medium"/>
+
+        <View android:layout_width="12dp" android:layout_height="12dp"
+            android:background="@color/priority_low" android:layout_marginEnd="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Thấp" android:textSize="11sp"
+            android:textColor="@color/priority_low"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <GridLayout
+            android:id="@+id/calendarGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="7"
+            android:padding="4dp"/>
+    </ScrollView>
+
+</LinearLayout>

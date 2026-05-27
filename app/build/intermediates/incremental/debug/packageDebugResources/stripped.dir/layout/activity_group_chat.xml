@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF5F5F5">
+
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500" app:titleTextColor="@color/white"/>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvChat"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="8dp" android:clipToPadding="false"/>
+
+    <!-- Input bar with attach -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="8dp"
+        android:background="@color/white" android:gravity="center_vertical">
+
+        <!-- Attach file button -->
+        <ImageButton android:id="@+id/btnAttach"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_add"
+            android:background="#F3E5F5"
+            android:contentDescription="Đính kèm tài liệu"
+            android:layout_marginEnd="8dp"/>
+
+        <EditText android:id="@+id/etMessage"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Nhập tin nhắn..."
+            android:maxLines="3" android:inputType="textMultiLine"
+            android:background="#F0F0F0" android:padding="12dp"
+            android:layout_marginEnd="8dp"/>
+
+        <Button android:id="@+id/btnSend"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Gửi" android:background="@color/purple_500"
+            android:textColor="@color/white" android:padding="12dp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF5F5F5">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500" app:titleTextColor="@color/white"/>
+    <Button android:id="@+id/btnAddMember" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="+ Thêm thành viên"
+        android:background="@color/purple_500" android:textColor="@color/white"
+        android:padding="12dp" android:visibility="gone"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Giữ lâu vào thành viên để quản lý quyền (chỉ trưởng nhóm)"
+        android:textSize="12sp" android:textColor="#888888"
+        android:gravity="center" android:padding="8dp"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvMembers"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:padding="8dp" android:clipToPadding="false"/>
+</LinearLayout>
